@@ -1,0 +1,36 @@
+{
+  "sample": true,
+  "workouts": [
+    {
+      "id": "home-a",
+      "name": "Home Workout A",
+      "exercises": [
+        {"id": "squat", "name": "Bodyweight squat", "sets": 3, "target": "8 reps", "image": "squat.svg"},
+        {"id": "push-up", "name": "Push-up", "sets": 2, "target": "6 reps"}
+      ]
+    },
+    {
+      "id": "home-b",
+      "name": "Home Workout B",
+      "exercises": [
+        {"id": "bridge", "name": "Glute bridge", "sets": 3, "target": "10 reps"},
+        {"id": "plank", "name": "Plank", "sets": 2, "target": "20 seconds"}
+      ]
+    },
+    {
+      "id": "gym",
+      "name": "Gym Workout",
+      "exercises": [
+        {"id": "leg-press", "name": "Leg press", "sets": 3, "target": "8 reps"},
+        {"id": "row", "name": "Seated cable row", "sets": 3, "target": "8 reps"}
+      ]
+    },
+    {
+      "id": "treadmill",
+      "name": "Treadmill",
+      "exercises": [
+        {"id": "walk", "name": "Treadmill walk", "sets": 3, "target": "5 minutes", "image": "treadmill.svg"}
+      ]
+    }
+  ]
+}

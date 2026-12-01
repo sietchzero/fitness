@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sietch Fitness</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Sietch Fitness</h1>
+      <p id="sample" hidden>Sample workouts</p>
+    </header>
+    <p id="status" role="status"></p>
+    <section id="menu" aria-labelledby="menu-title" hidden>
+      <h2 id="menu-title" tabindex="-1">Choose a workout</h2>
+      <div id="choices"></div>
+    </section>
+    <section id="workout" aria-labelledby="workout-title" hidden>
+      <button type="button" id="back">All workouts</button>
+      <h2 id="workout-title" tabindex="-1"></h2>
+      <label id="progress-label" for="progress"></label>
+      <progress id="progress" max="1" value="0"></progress>
+      <div id="exercises"></div>
+      <button type="button" id="reset">Reset workout</button>
+    </section>
+  </main>
+</body>
+</html>
