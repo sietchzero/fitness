@@ -1,17 +1,17 @@
 :root {
   color-scheme: light;
   font: 100%/1.5 system-ui, sans-serif;
-  --ink: #27241e;
-  --sand: #f2e7d3;
-  --paper: #fff8ea;
-  --rust: #884123;
-  --rust-light: #edaf76;
-  --border: #937855;
-  --divider: #dac6a7;
-  --selected: #f1dcc0;
+  --ink: #172633;
+  --canvas: #f0f4f7;
+  --surface: #ffffff;
+  --accent: #00695f;
+  --accent-light: #73d6c3;
+  --border: #7b8b96;
+  --divider: #dbe3e9;
+  --selected: #dcefe9;
   color: var(--ink);
-  background: var(--sand);
-  accent-color: var(--rust);
+  background: var(--canvas);
+  accent-color: var(--accent);
 }
 
 * { box-sizing: border-box; }
@@ -22,16 +22,16 @@ header {
   margin: 0 0 1.75rem;
   padding: 1.75rem 1.25rem;
   border-radius: .85rem;
-  border-bottom: .25rem solid var(--rust-light);
+  border-bottom: .25rem solid var(--accent-light);
   background: var(--ink);
-  color: var(--paper);
+  color: var(--surface);
 }
 
 h1, h2, p { margin: 0; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
 h1 { font-size: clamp(2.25rem, 8vw, 3.25rem); font-weight: normal; }
 h2 { font-size: 1.65rem; margin-bottom: 1rem; }
-#sample { color: var(--rust-light); margin-top: .4rem; }
+#sample { color: var(--accent-light); margin-top: .4rem; }
 #status:not(:empty) { margin: 0 0 1rem; }
 
 #choices { display: grid; gap: .75rem; }
@@ -47,7 +47,7 @@ button, #choices a {
   padding: .65rem 1rem;
   border: 1px solid var(--border);
   border-radius: .4rem;
-  background: var(--paper);
+  background: var(--surface);
   color: inherit;
   font: inherit;
   font-weight: 650;
@@ -59,7 +59,7 @@ button, #choices a {
   button:not(:disabled):hover, #choices a:hover { background: var(--selected); }
 }
 
-:focus-visible { outline: 3px solid var(--rust); outline-offset: 3px; }
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 #back { margin-bottom: 1.25rem; }
 .workout-progress {
   position: sticky;
@@ -69,7 +69,7 @@ button, #choices a {
   padding: .65rem .75rem;
   border: 1px solid var(--border);
   border-radius: .5rem;
-  background: var(--paper);
+  background: var(--surface);
 }
 #progress-label { display: block; font-variant-numeric: tabular-nums; }
 progress { display: block; width: 100%; height: .85rem; margin: .35rem 0 0; }
@@ -79,7 +79,7 @@ fieldset {
   padding: .65rem;
   border: 1px solid var(--border);
   border-radius: .5rem;
-  background: var(--paper);
+  background: var(--surface);
 }
 
 legend { padding: 0 .4rem; font-weight: 700; }
