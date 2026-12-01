@@ -83,7 +83,16 @@ fieldset {
 }
 
 legend { padding: 0 .4rem; font-weight: 700; }
-fieldset img { display: block; margin-bottom: .35rem; }
+#workout-instructions { margin: 0 0 1rem; }
+#choices small { margin-left: .55rem; font-weight: 500; }
+.exercise-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin-bottom: .35rem;
+  border-radius: .35rem;
+}
 fieldset p { margin-bottom: .65rem; }
 fieldset label {
   display: flex;

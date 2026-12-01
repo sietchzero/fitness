@@ -1,25 +1,39 @@
 {
-  "sample": true,
   "workouts": [
     {
       "id": "home-a",
       "name": "Home Workout A",
+      "instructions": "Do one set of each exercise in order. Complete 3 rounds, resting 20 seconds between rounds. Alternate Home A and B without fixed days.",
       "exercises": [
-        {"id": "squat", "name": "Bodyweight squat", "sets": 3, "target": "8 reps", "image": "squat.svg"},
-        {"id": "push-up", "name": "Push-up", "sets": 2, "target": "6 reps"}
+        {"id": "incline-pushup", "name": "Incline pushup", "sets": 3, "target": "8 reps", "image": "images/incline-pushup.webp"},
+        {"id": "goblet-squat", "name": "Goblet squat", "sets": 3, "target": "8 reps", "image": "images/goblet-squat.webp"},
+        {"id": "one-arm-row", "name": "One-arm dumbbell row", "sets": 3, "target": "8 reps on each side", "image": "images/one-arm-row.webp"},
+        {"id": "romanian-deadlift", "name": "Romanian deadlift", "sets": 3, "target": "8 reps", "image": "images/romanian-deadlift.webp"},
+        {"id": "hammer-curl", "name": "Hammer curl", "sets": 3, "target": "8 reps", "image": "images/hammer-curl.webp"},
+        {"id": "dead-bug", "name": "Dead bug", "sets": 3, "target": "6 reps on each side", "image": "images/dead-bug.webp"},
+        {"id": "farmer-carry", "name": "Farmer carry / hold", "sets": 3, "target": "20–30 seconds or 10–15 steps", "image": "images/farmer-carry.webp"},
+        {"id": "fast-march", "name": "Fast march in place", "sets": 3, "target": "30–40 seconds", "image": "images/fast-march.webp"}
       ]
     },
     {
       "id": "home-b",
       "name": "Home Workout B",
+      "instructions": "Do one set of each exercise in order. Complete 3 rounds, resting 20 seconds between rounds. Alternate Home A and B without fixed days.",
       "exercises": [
-        {"id": "bridge", "name": "Glute bridge", "sets": 3, "target": "10 reps"},
-        {"id": "plank", "name": "Plank", "sets": 2, "target": "20 seconds"}
+        {"id": "floor-press", "name": "Dumbbell floor press", "sets": 3, "target": "8 reps", "image": "images/floor-press.webp"},
+        {"id": "reverse-lunge", "name": "Reverse lunge", "sets": 3, "target": "5 reps on each leg", "image": "images/reverse-lunge.webp"},
+        {"id": "bent-over-row", "name": "Bent-over row", "sets": 3, "target": "8 reps", "image": "images/bent-over-row.webp"},
+        {"id": "glute-bridge", "name": "Glute bridge", "sets": 3, "target": "10 reps", "image": "images/glute-bridge.webp"},
+        {"id": "triceps-kickback", "name": "Triceps kickback", "sets": 3, "target": "8 reps on each arm", "image": "images/triceps-kickback.webp"},
+        {"id": "side-plank", "name": "Side plank", "sets": 3, "target": "15–20 seconds on each side", "image": "images/side-plank.webp"},
+        {"id": "suitcase-carry", "name": "Suitcase carry / hold", "sets": 3, "target": "20 seconds on each side", "image": "images/suitcase-carry.webp"},
+        {"id": "air-boxing", "name": "Air boxing", "sets": 3, "target": "30–40 seconds", "image": "images/air-boxing.webp"}
       ]
     },
     {
       "id": "gym",
       "name": "Gym Workout",
+      "sample": true,
       "exercises": [
         {"id": "leg-press", "name": "Leg press", "sets": 3, "target": "8 reps"},
         {"id": "row", "name": "Seated cable row", "sets": 3, "target": "8 reps"}
@@ -28,6 +42,7 @@
     {
       "id": "treadmill",
       "name": "Treadmill",
+      "sample": true,
       "exercises": [
         {"id": "walk", "name": "Treadmill walk", "sets": 3, "target": "5 minutes", "image": "treadmill.svg"}
       ]

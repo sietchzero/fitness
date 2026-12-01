@@ -3,6 +3,8 @@ const menu = document.querySelector("#menu");
 const choices = document.querySelector("#choices");
 const workoutView = document.querySelector("#workout");
 const title = document.querySelector("#workout-title");
+const instructions = document.querySelector("#workout-instructions");
+const sample = document.querySelector("#sample");
 const exercises = document.querySelector("#exercises");
 const progress = document.querySelector("#progress");
 const progressLabel = document.querySelector("#progress-label");
@@ -39,6 +41,10 @@ function updateProgress() {
 function showWorkout(workout, moveFocus) {
   const state = saved[workout.id] ??= {};
   title.textContent = workout.name;
+  sample.hidden = !workout.sample;
+  sample.textContent = "Sample workout";
+  instructions.textContent = workout.instructions ?? "";
+  instructions.hidden = !workout.instructions;
   exercises.replaceChildren();
 
   for (const exercise of workout.exercises) {
@@ -51,8 +57,8 @@ function showWorkout(workout, moveFocus) {
       const image = document.createElement("img");
       image.src = exercise.image;
       image.alt = "";
-      image.width = 96;
-      image.height = 64;
+      image.className = "exercise-image";
+      image.loading = "lazy";
       card.append(image);
     }
 
@@ -97,6 +103,7 @@ function renderRoute(moveFocus) {
   } else {
     workoutView.hidden = true;
     menu.hidden = false;
+    sample.hidden = true;
     if (moveFocus) document.querySelector("#menu-title").focus();
   }
 }
@@ -108,12 +115,19 @@ async function load() {
     const response = await fetch("./workouts.json");
     if (!response.ok) throw new Error("Workouts unavailable");
     const data = await response.json();
-    workouts = data.workouts;
-    document.querySelector("#sample").hidden = !data.sample;
+    workouts = data.workouts.map(workout => ({
+      ...workout,
+      sample: workout.sample ?? data.sample
+    }));
     for (const workout of workouts) {
       const link = document.createElement("a");
       link.href = `#${workout.id}`;
       link.textContent = workout.name;
+      if (workout.sample) {
+        const sampleLabel = document.createElement("small");
+        sampleLabel.textContent = "Sample";
+        link.append(sampleLabel);
+      }
       choices.append(link);
     }
     window.addEventListener("hashchange", () => renderRoute(true));
