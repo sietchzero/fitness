@@ -1,9 +1,17 @@
 :root {
   color-scheme: light;
   font: 100%/1.5 system-ui, sans-serif;
-  color: #29241f;
-  background: #f3e9d7;
-  accent-color: #755039;
+  --ink: #172633;
+  --canvas: #f0f4f7;
+  --surface: #ffffff;
+  --accent: #00695f;
+  --accent-light: #73d6c3;
+  --border: #7b8b96;
+  --divider: #dbe3e9;
+  --selected: #dcefe9;
+  color: var(--ink);
+  background: var(--canvas);
+  accent-color: var(--accent);
 }
 
 * { box-sizing: border-box; }
@@ -14,16 +22,16 @@ header {
   margin: 0 0 1.75rem;
   padding: 1.75rem 1.25rem;
   border-radius: .85rem;
-  border-bottom: .25rem solid #bc8a62;
-  background: #29241f;
-  color: #f3e9d7;
+  border-bottom: .25rem solid var(--accent-light);
+  background: var(--ink);
+  color: var(--surface);
 }
 
 h1, h2, p { margin: 0; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.15; }
 h1 { font-size: clamp(2.25rem, 8vw, 3.25rem); font-weight: normal; }
 h2 { font-size: 1.65rem; margin-bottom: 1rem; }
-#sample { color: #e8c59e; margin-top: .4rem; }
+#sample { color: var(--accent-light); margin-top: .4rem; }
 #status:not(:empty) { margin: 0 0 1rem; }
 
 #choices { display: grid; gap: .75rem; }
@@ -37,9 +45,9 @@ button, #choices a {
   align-items: center;
   min-height: 3.25rem;
   padding: .65rem 1rem;
-  border: 1px solid #a88c73;
+  border: 1px solid var(--border);
   border-radius: .4rem;
-  background: #fcf5e9;
+  background: var(--surface);
   color: inherit;
   font: inherit;
   font-weight: 650;
@@ -47,7 +55,11 @@ button, #choices a {
   cursor: pointer;
 }
 
-:focus-visible { outline: 3px solid #895531; outline-offset: 3px; }
+@media (hover: hover) {
+  button:not(:disabled):hover, #choices a:hover { background: var(--selected); }
+}
+
+:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 #back { margin-bottom: 1.25rem; }
 .workout-progress {
   position: sticky;
@@ -55,9 +67,9 @@ button, #choices a {
   z-index: 1;
   margin-bottom: 1rem;
   padding: .65rem .75rem;
-  border: 1px solid #a88c73;
+  border: 1px solid var(--border);
   border-radius: .5rem;
-  background: #fcf5e9;
+  background: var(--surface);
 }
 #progress-label { display: block; font-variant-numeric: tabular-nums; }
 progress { display: block; width: 100%; height: .85rem; margin: .35rem 0 0; }
@@ -65,13 +77,22 @@ fieldset {
   min-width: 0;
   margin: 0 0 1rem;
   padding: .65rem;
-  border: 1px solid #a88c73;
+  border: 1px solid var(--border);
   border-radius: .5rem;
-  background: #fcf5e9;
+  background: var(--surface);
 }
 
 legend { padding: 0 .4rem; font-weight: 700; }
-fieldset img { display: block; margin-bottom: .35rem; }
+#workout-instructions { margin: 0 0 1rem; }
+#choices small { margin-left: .55rem; font-weight: 500; }
+.exercise-image {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  margin-bottom: .35rem;
+  border-radius: .35rem;
+}
 fieldset p { margin-bottom: .65rem; }
 fieldset label {
   display: flex;
@@ -79,11 +100,11 @@ fieldset label {
   gap: .75rem;
   min-height: 3.25rem;
   padding: .4rem .6rem;
-  border-top: 1px solid #dccab4;
+  border-top: 1px solid var(--divider);
   cursor: pointer;
 }
 
-fieldset label:has(input:checked) { background: #efe0cb; }
+fieldset label:has(input:checked) { background: var(--selected); }
 input[type="checkbox"] { width: 1.45rem; height: 1.45rem; margin: 0; }
 #reset { justify-content: center; width: 100%; }
 button:disabled { opacity: .6; cursor: default; }
